@@ -1,0 +1,5 @@
+finding_id,asset_id,function,cvss,finding,exposure,patch_status,validation_status
+K-001,GB-WAT-01,SCADA server,9.8,Remote Code Execution,segmented OT,unsupported version,scan 90 days old
+K-002,GB-WAT-02,Historian server,8.1,Privilege Escalation,internal,unknown,unverified
+K-003,GB-WAT-03,Engineering workstation,7.5,Outdated Windows components,internal,unknown,unverified
+K-004,GB-WAT-04,Monitoring server,9.8,Critical Remote Code Execution,internet access,unknown,unverified
